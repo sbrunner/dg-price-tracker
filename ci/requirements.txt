@@ -1,2 +1,2 @@
-c2cciutils==1.2.14
+c2cciutils==1.2.36
 pipfile==0.0.2
